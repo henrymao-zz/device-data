@@ -1,7 +1,6 @@
 #!/usr/bin/env python
 
 #############################################################################
-# Asterfusion X306Y-48T
 #
 # Platform and model specific eeprom subclass, inherits from the base class,
 # and provides the followings:
